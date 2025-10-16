@@ -1,0 +1,54 @@
+I want to  create an nextjs website with tailwindcss and typescript whic contains following functionalities
+
+Logo on the top left of the website. The logo should be clickable and should redirect to home page. 
+
+Navbar:
+	- Home
+	- Profile on the top right corner of the website
+	- About Us
+	- Sign in
+	- Contact Us
+	- An AI Search bar for asking questions related to website or mainly for suggesting nearest hospitals, Doctors or medical stores or clinics 	according to the description of the patient and the area in which they are located
+	- Range in Kilometers (choice bar)
+	- an Button Add Location which uses google maps for location and current location.
+Home:
+	- An Hero Section consisting of our slogan and an hero image, below the slogan there will be an button with use AI.
+	- below hero section there will be 2 rows consisting of 4 cards in a row. Each card will contain what are the services we provide and some 	  	description
+	- below cards there will be an section showing how many people sign-up with us, how much accurate the ai is 
+	- an slow infinite horizontal auto scrolling section of hospital and patient reviews
+	- below that an section consist of Trusted by companies whose logos are inside an 3d animation onclick box
+
+Sign up/Sign in:
+	- a page for account sign up or sign in
+	- username
+	- Password
+
+After sign up/sign in the button should disappear and there should be an profile button with profile icon
+
+Profile: 
+	- My-Account
+	- Appointments
+	- Medical History
+	- Settings
+	- Sign Out
+
+After adding an specific location the there will be an list of Hospitals and medical stores with the provided range (Default Range will be None).
+On the top of the list of all the  hospitals near that area there will be an section for filters like 1: Government, Private or semi-Government
+2: Rating system on the basis of stars majority of people have given to that hospital
+
+Hospital Card:
+	- An image of Hospital in Background
+	- Logo of the Hospital
+	- Title: Name of Hospital
+	- Staff , Faculties, Beds Available, Location, Reviews
+	- Button: Book and Appointment
+	- Open or Closed lable
+	- Open and Close Timings
+	-> if Book an Appointment there will be an Token No. and Timing will be provided. In case missed the appointment an button for re-apply for 	appointment.
+
+Footer:
+	- Quick Links
+	- Products
+	- Contact Us	
+	- In the end: @2025 <BrandName> . All Rights Reserved.
+ 
